@@ -1,0 +1,17 @@
+# Virtual environment
+ml-venv/
+
+# Environment variables
+foodsense_backend/.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Ignore contents but keep folders
+foodsense_backend/data/*
+foodsense_backend/model/*
+
+# Keep the folders (via placeholder files)
+!foodsense_backend/data/.gitkeep
+!foodsense_backend/model/.gitkeep

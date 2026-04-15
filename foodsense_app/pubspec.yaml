@@ -1,0 +1,59 @@
+name: foodsense
+description: "FoodSense - AI-powered nutrition tracking app"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+
+  cupertino_icons: ^1.0.8
+
+  # ── Networking ──────────────────────────────────────────────────────────────
+  http: ^1.2.1                    # REST API calls to Flask backend
+
+  # ── Camera / Image ──────────────────────────────────────────────────────────
+  image_picker: ^1.1.2            # Pick image from camera or gallery
+
+  # ── Voice ────────────────────────────────────────────────────────────────────
+  speech_to_text: ^7.3.0          # Microphone -> text (STT) — fixes Kotlin error in 6.x
+  flutter_tts: ^4.2.0             # Text -> speech readout (TTS)
+
+  # ── Charts ───────────────────────────────────────────────────────────────────
+  fl_chart: ^1.2.0                # Pie chart on dashboard
+
+  # ── Firebase ──────────────────────────────────────────────────────────────────
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.7.0
+  cloud_firestore: ^5.6.12
+  google_sign_in: ^6.3.0
+
+  # ── Utilities ────────────────────────────────────────────────────────────────
+  intl: ^0.19.0   # Date formatting
+  flutter_local_notifications: ^17.0.0     
+  timezone: ^0.9.2             
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon.png
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon.png
+  min_sdk_android: 21
+flutter_native_splash:
+  color: "#0B3D2E"
+  image: assets/icon.png
+  android_12:
+    color: "#0B3D2E"
+    image: assets/icon.png
