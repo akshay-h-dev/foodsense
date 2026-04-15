@@ -247,7 +247,7 @@ Outputs:
 ---
 
 ## License
-Add your preferred license (MIT/Apache-2.0/etc.) before publishing.
+none
 
 ---
 
