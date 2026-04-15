@@ -226,7 +226,7 @@ class NutritionDB:
         if not query:
             return None
 
-        load_dotenv(dotenv_path="../.env") 
+        load_dotenv() 
         api_key = os.getenv("USDA_API_KEY") or os.getenv("FDC_API_KEY") # create api key and add USDA_API_KEY=your_api_key
         payload = {"query": query, "pageSize": 1, "pageNumber": 1}
         params = {"api_key": api_key}
