@@ -1,4 +1,4 @@
-# FoodSense — AI-powered Nutrition Tracking (Flutter + Flask + Local AI)
+# FoodSense — ML-powered Nutrition Tracking (Flutter + Flask + Local ML)
 
 FoodSense is a local-first nutrition tracking app that:
 - **Scans food images** and predicts the food category using a **TFLite MobileNetV2** model (Food-101).
@@ -57,7 +57,7 @@ foodsense/
 │   │   └── screens/                   # Dashboard, Scan, Voice, Profile, etc.
 │   └── pubspec.yaml
 │
-└── foodsense_backend/                 # Local Flask + AI + nutrition DB
+└── foodsense_backend/                 # Local Flask + ML + nutrition DB
     ├── app.py                         # Flask API (/predict, /voice)
     ├── nutrition_db.py                # Indian DB -> USDA fallback
     ├── requirements.txt               # backend runtime deps
